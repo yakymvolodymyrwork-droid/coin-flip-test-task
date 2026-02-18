@@ -1,0 +1,70 @@
+export const TIMING = {
+  MIN_SPIN_DURATION: 2000,
+  RESULT_DISPLAY_DURATION: 2500,
+  API_MIN_DELAY: 500,
+  API_MAX_DELAY: 1500,
+} as const;
+
+export const LAYOUT = {
+  PORTRAIT: {
+    COIN_Y_RATIO: 0.35,
+    COIN_SCALE: 0.5,
+    BUTTON_Y_OFFSET: 140,
+    BUTTON_SPACING: 20,
+  },
+  LANDSCAPE: {
+    COIN_Y_RATIO: 0.45,
+    COIN_SCALE: 0.65,
+    BUTTON_Y_OFFSET: 60,
+    BUTTON_SPACING: 30,
+  },
+} as const;
+
+export const GAME_CONFIG = {
+  COIN_BASE_SIZE: 80,
+  COIN_MAX_SCALE: 0.5,
+  SPIN_SPEED: 0.25,
+  SPIN_DECELERATION: 0.92,
+  SPIN_MIN_SPEED: 0.02,
+  TOSS_HEIGHT: 80,
+  TOSS_DURATION: 45,
+  SCALE_SMOOTH_THRESHOLD: 0.92,
+  SQUASH_AMOUNT: 0.15,
+  WOBBLE_AMOUNT: 0.08,
+  BUTTON_WIDTH: 160,
+  BUTTON_HEIGHT: 60,
+  BUTTON_SPACING: 30,
+  BUTTON_HOVER_SCALE: 1.05,
+  BUTTON_PRESS_SCALE: 0.95,
+  BUTTON_SCALE_SPEED: 0.15,
+  POPUP_WIDTH: 320,
+  POPUP_HEIGHT: 160,
+  POPUP_BG_COLOR: 0x1a1a2e,
+  POPUP_BORDER_COLOR: 0xffffff,
+  POPUP_BORDER_WIDTH: 4,
+  POPUP_CORNER_RADIUS: 20,
+  FADE_STEP: 0.08,
+  COIN_TEXTURE_PATH: "/src/assets/coin.png",
+  COIN_ATLAS_PATH: "/src/assets/coin.json",
+  SOUND_FLIP_PATH: "/src/assets/flip.mp3",
+  SOUND_WIN_PATH: "/src/assets/win.mp3",
+  SOUND_LOSE_PATH: "/src/assets/lose.mp3",
+  SOUND_VOLUME: 0.5,
+  COLOR_WIN: 0x4caf50,
+  COLOR_LOSE: 0xf44336,
+  COLOR_HEADS_BTN: 0x4caf50,
+  COLOR_TAILS_BTN: 0x2196f3,
+  COLOR_BG: 0x2c3e50,
+} as const;
+
+export const MESSAGES = {
+  WIN: "YOU WIN!",
+  LOSE: "YOU LOSE!",
+  ERROR: "Error occurred!",
+  LOADING: "Tossing...",
+} as const;
+
+export const BUTTON_LABELS = {
+  HEADS: "HEADS",
+  TAILS: "TAILS",
+} as const;

@@ -1,0 +1,30 @@
+{
+  "name": "coin-flip-test",
+  "version": "1.0.0",
+  "description": "An interactive mini-game where players predict the outcome of a coin toss. The game features animations, responsive design, and sound effects.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "lint": "eslint src/",
+    "lint:fix": "eslint src/ --fix",
+    "format": "prettier --write src/"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "pixi.js": "^8.16.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "@types/node": "^25.2.3",
+    "eslint": "^9.0.0",
+    "prettier": "^3.2.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.0.0",
+    "vite": "^7.3.1",
+    "vite-plugin-checker": "^0.12.0"
+  }
+}
